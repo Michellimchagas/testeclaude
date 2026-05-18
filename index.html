@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MGM Turbo — Protótipo ArenaCash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       CABEÇALHO DO PROTÓTIPO
+  ═══════════════════════════════════ -->
+  <header class="proto-header">
+    <span class="proto-header-brand"><span>arena</span>cash</span>
+    <span class="proto-header-title">MGM Turbo · 3 Telas Principais · Q2 2026</span>
+    <span class="proto-header-credit">Product Arena</span>
+  </header>
+
+
+  <!-- ══════════════════════════════════
+       TELA 1 — HOME / CARTEIRA
+  ═══════════════════════════════════ -->
+  <section class="proto-section" id="section-home">
+
+    <div class="proto-annotation">
+      <span class="annotation-num">01</span>
+      <div class="annotation-body">
+        <strong>Home / Carteira</strong>
+        <p>Ponto de entrada do fluxo. O saldo total e a rentabilidade do mês são o protagonista. O banner MGM Turbo fica em destaque logo abaixo — alto no scroll, antes dos investimentos ativos — para ativar o canal de indicação sem sair da jornada natural do usuário.</p>
+      </div>
+    </div>
+
+    <div class="phone">
+
+      <!-- Status bar -->
+      <div class="status-bar status-bar--dark">
+        <span>9:41</span>
+        <div class="status-icons">
+          <!-- Signal -->
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <rect x="0"   y="6" width="3"   height="6"  rx="1" fill="white"/>
+            <rect x="4.5" y="4" width="3"   height="8"  rx="1" fill="white"/>
+            <rect x="9"   y="2" width="3"   height="10" rx="1" fill="white"/>
+            <rect x="13.5" y="0" width="2.5" height="12" rx="1" fill="white" opacity="0.35"/>
+          </svg>
+          <!-- Wi-fi -->
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <path d="M8 3C10.2 3 12.2 3.9 13.6 5.4L15 4C13.2 2.2 10.7 1 8 1C5.3 1 2.8 2.2 1 4L2.4 5.4C3.8 3.9 5.8 3 8 3Z" fill="white"/>
+            <path d="M8 6C9.4 6 10.6 6.6 11.5 7.5L12.9 6.1C11.6 4.8 9.9 4 8 4C6.1 4 4.4 4.8 3.1 6.1L4.5 7.5C5.4 6.6 6.6 6 8 6Z" fill="white"/>
+            <circle cx="8" cy="10.5" r="1.5" fill="white"/>
+          </svg>
+          <!-- Battery -->
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true">
+            <rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="white" stroke-opacity="0.4"/>
+            <rect x="2" y="2" width="16" height="8" rx="2" fill="white"/>
+            <path d="M23 4.5V7.5C23.8 7.2 24.5 6.5 24.5 6C24.5 5.5 23.8 4.8 23 4.5Z" fill="white" opacity="0.4"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- App header -->
+      <div class="app-header">
+        <div class="logo">
+          <span class="logo-symbol">A</span>
+          <span class="logo-wordmark">arenacash</span>
+        </div>
+        <button class="icon-btn" aria-label="Notificações">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+          </svg>
+          <span class="notif-dot"></span>
+        </button>
+      </div>
+
+      <!-- Scrollable content -->
+      <div class="screen-scroll">
+
+        <!-- Hero dark -->
+        <div class="hero-dark">
+          <p class="hero-greeting">Bom dia, Ana</p>
+          <p class="hero-label">Total investido</p>
+          <p class="hero-balance">R$ 1.847,30</p>
+          <div class="hero-return">
+            <span class="return-positive">+R$ 41,50</span>
+            <span class="return-period">esse mês · +2,3%</span>
+          </div>
+          <div class="hero-quick-stats">
+            <div class="qstat">
+              <span class="qstat-label">Rentab. 12m</span>
+              <span class="qstat-value up">+18,7%</span>
+            </div>
+            <div class="qstat-divider"></div>
+            <div class="qstat">
+              <span class="qstat-label">Ativos</span>
+              <span class="qstat-value">3</span>
+            </div>
+            <div class="qstat-divider"></div>
+            <div class="qstat">
+              <span class="qstat-label">NPS</span>
+              <span class="qstat-value">62</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-area">
+
+          <!-- MGM Turbo Banner -->
+          <div class="mgm-banner">
+            <div class="mgm-banner-body">
+              <span class="mgm-tag">MGM Turbo</span>
+              <p class="mgm-title">Indique amigos, ganhe R$ 30</p>
+              <p class="mgm-desc">Seu amigo também ganha R$ 30 na primeira aplicação.</p>
+              <button class="btn-text">Compartilhar link →</button>
+            </div>
+            <div class="mgm-icon" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <circle cx="28" cy="28" r="28" fill="#FF494C" opacity="0.08"/>
+                <circle cx="28" cy="28" r="18" fill="#FF494C" opacity="0.1"/>
+                <!-- Gift icon -->
+                <rect x="16" y="27" width="24" height="14" rx="2" stroke="#FF494C" stroke-width="1.8"/>
+                <rect x="14" y="22" width="28" height="7" rx="2" stroke="#FF494C" stroke-width="1.8"/>
+                <line x1="28" y1="22" x2="28" y2="41" stroke="#FF494C" stroke-width="1.8"/>
+                <path d="M28 22 C28 22 22 14 28 14 C34 14 28 22 28 22" stroke="#FF494C" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Meus investimentos -->
+          <div class="section-header">
+            <span class="section-label">M E U S &nbsp; I N V E S T I M E N T O S</span>
+            <a href="#" class="link-sm">Ver todos</a>
+          </div>
+
+          <div class="inv-card">
+            <div class="inv-card-header">
+              <div>
+                <p class="inv-name">CDB Banco Inter</p>
+                <p class="inv-meta">Venc. em 18 meses · Liquidez diária</p>
+              </div>
+              <span class="rate-badge up">+13,2% a.a.</span>
+            </div>
+            <div class="inv-card-footer">
+              <span class="inv-amount">R$ 850,00</span>
+              <span class="inv-gain up">+R$ 112,20</span>
+            </div>
+          </div>
+
+          <div class="inv-card">
+            <div class="inv-card-header">
+              <div>
+                <p class="inv-name">LCI Bradesco</p>
+                <p class="inv-meta">Venc. em 12 meses · IR isento</p>
+              </div>
+              <span class="rate-badge up">+11,8% a.a.</span>
+            </div>
+            <div class="inv-card-footer">
+              <span class="inv-amount">R$ 997,30</span>
+              <span class="inv-gain up">+R$ 117,70</span>
+            </div>
+          </div>
+
+          <div class="inv-card">
+            <div class="inv-card-header">
+              <div>
+                <p class="inv-name">Tesouro Selic 2029</p>
+                <p class="inv-meta">Resgate imediato · Sem risco</p>
+              </div>
+              <span class="rate-badge up">+10,5% a.a.</span>
+            </div>
+            <div class="inv-card-footer">
+              <span class="inv-amount">R$ 0,00</span>
+              <span class="inv-gain neutral">Sem aporte</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom nav -->
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button class="nav-item active" aria-current="page">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          <span>Investir</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          <span>Carteira</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          <span>Cripto</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Perfil</span>
+        </button>
+      </nav>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       TELA 2 — INDIQUE AMIGOS (MGM)
+  ═══════════════════════════════════ -->
+  <section class="proto-section" id="section-mgm">
+
+    <div class="proto-annotation">
+      <span class="annotation-num">02</span>
+      <div class="annotation-body">
+        <strong>Indique amigos — MGM Turbo</strong>
+        <p>Tela central do fluxo. Mostra o incentivo duplo (você e o amigo ganham R$ 30), o link de indicação personalizado e o status de cada indicação: cadastrou, aplicou, bônus liberado. Mantém o usuário engajado no canal e facilita o acompanhamento.</p>
+      </div>
+    </div>
+
+    <div class="phone">
+
+      <!-- Status bar -->
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <rect x="0"   y="6" width="3"   height="6"  rx="1" fill="#141414"/>
+            <rect x="4.5" y="4" width="3"   height="8"  rx="1" fill="#141414"/>
+            <rect x="9"   y="2" width="3"   height="10" rx="1" fill="#141414"/>
+            <rect x="13.5" y="0" width="2.5" height="12" rx="1" fill="#141414" opacity="0.35"/>
+          </svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <path d="M8 3C10.2 3 12.2 3.9 13.6 5.4L15 4C13.2 2.2 10.7 1 8 1C5.3 1 2.8 2.2 1 4L2.4 5.4C3.8 3.9 5.8 3 8 3Z" fill="#141414"/>
+            <path d="M8 6C9.4 6 10.6 6.6 11.5 7.5L12.9 6.1C11.6 4.8 9.9 4 8 4C6.1 4 4.4 4.8 3.1 6.1L4.5 7.5C5.4 6.6 6.6 6 8 6Z" fill="#141414"/>
+            <circle cx="8" cy="10.5" r="1.5" fill="#141414"/>
+          </svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true">
+            <rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="#141414" stroke-opacity="0.4"/>
+            <rect x="2" y="2" width="16" height="8" rx="2" fill="#141414"/>
+            <path d="M23 4.5V7.5C23.8 7.2 24.5 6.5 24.5 6C24.5 5.5 23.8 4.8 23 4.5Z" fill="#141414" opacity="0.4"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Back header -->
+      <div class="screen-header-back">
+        <button class="icon-btn" aria-label="Voltar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <h2 class="screen-title">Indique amigos</h2>
+        <div style="width:40px" aria-hidden="true"></div>
+      </div>
+
+      <!-- Scrollable content -->
+      <div class="screen-scroll">
+        <div class="content-area">
+
+          <!-- Incentive card -->
+          <div class="incentive-card">
+            <div class="incentive-row">
+              <div class="incentive-side">
+                <span class="incentive-label">Você ganha</span>
+                <span class="incentive-amount">R$ 30</span>
+              </div>
+              <div class="incentive-divider-v" aria-hidden="true"></div>
+              <div class="incentive-side">
+                <span class="incentive-label">Seu amigo ganha</span>
+                <span class="incentive-amount">R$ 30</span>
+              </div>
+            </div>
+            <p class="incentive-note">O bônus é liberado quando o amigo faz a primeira aplicação.</p>
+          </div>
+
+          <!-- How it works -->
+          <div class="how-works" aria-label="Como funciona">
+            <div class="step">
+              <div class="step-num">1</div>
+              <p class="step-text">Compartilhe seu link</p>
+            </div>
+            <div class="step-connector" aria-hidden="true"></div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <p class="step-text">Amigo se cadastra e investe</p>
+            </div>
+            <div class="step-connector" aria-hidden="true"></div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <p class="step-text">Vocês dois ganham R$ 30</p>
+            </div>
+          </div>
+
+          <!-- Link section -->
+          <div class="section-header">
+            <span class="section-label">S E U &nbsp; L I N K</span>
+          </div>
+          <div class="link-box">
+            <span class="link-url">arenacash.com/indica/ANACASH</span>
+            <button class="btn-copy">Copiar</button>
+          </div>
+
+          <!-- Referrals -->
+          <div class="section-header" style="margin-top:20px">
+            <span class="section-label">S U A S &nbsp; I N D I C A Ç Õ E S</span>
+            <span class="count-badge" aria-label="3 indicações">3</span>
+          </div>
+
+          <!-- Referral 1: done -->
+          <div class="referral-item">
+            <div class="referral-avatar" style="background:rgba(31,160,91,0.12); color:#1FA05B" aria-hidden="true">CM</div>
+            <div class="referral-info">
+              <p class="referral-name">Carla Menezes</p>
+              <div class="referral-steps">
+                <span class="step-pill done">Cadastrou</span>
+                <span class="step-sep" aria-hidden="true">›</span>
+                <span class="step-pill done">Aplicou</span>
+              </div>
+            </div>
+            <span class="badge badge--success">Bônus liberado</span>
+          </div>
+
+          <!-- Referral 2: waiting -->
+          <div class="referral-item">
+            <div class="referral-avatar" style="background:rgba(224,138,30,0.12); color:#E08A1E" aria-hidden="true">PS</div>
+            <div class="referral-info">
+              <p class="referral-name">Pedro Santos</p>
+              <div class="referral-steps">
+                <span class="step-pill done">Cadastrou</span>
+                <span class="step-sep" aria-hidden="true">›</span>
+                <span class="step-pill pending">Aplicou</span>
+              </div>
+            </div>
+            <span class="badge badge--warning">Aguardando</span>
+          </div>
+
+          <!-- Referral 3: pending -->
+          <div class="referral-item">
+            <div class="referral-avatar" style="background:var(--n100); color:var(--n500)" aria-hidden="true">TR</div>
+            <div class="referral-info">
+              <p class="referral-name">Thiago Rocha</p>
+              <div class="referral-steps">
+                <span class="step-pill pending">Cadastrou</span>
+                <span class="step-sep" aria-hidden="true">›</span>
+                <span class="step-pill pending">Aplicou</span>
+              </div>
+            </div>
+            <span class="badge badge--neutral">Pendente</span>
+          </div>
+
+          <!-- CTA -->
+          <button class="btn-primary full" style="margin-top:20px">Compartilhar link</button>
+
+        </div>
+      </div>
+
+      <!-- Bottom nav -->
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </button>
+        <button class="nav-item active" aria-current="page">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          <span>Investir</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          <span>Carteira</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          <span>Cripto</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Perfil</span>
+        </button>
+      </nav>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       TELA 3 — BÔNUS DISPONÍVEL
+  ═══════════════════════════════════ -->
+  <section class="proto-section" id="section-bonus">
+
+    <div class="proto-annotation">
+      <span class="annotation-num">03</span>
+      <div class="annotation-body">
+        <strong>Bônus disponível</strong>
+        <p>Estado de celebração que fecha o loop do MGM Turbo. Aparece quando o amigo indicado faz a primeira aplicação. Confirma quem gerou o bônus, mostra o valor disponível e direciona o usuário para investir — convertendo o incentivo em nova aplicação.</p>
+      </div>
+    </div>
+
+    <div class="phone">
+
+      <!-- Status bar (light) -->
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <rect x="0"   y="6" width="3"   height="6"  rx="1" fill="#141414"/>
+            <rect x="4.5" y="4" width="3"   height="8"  rx="1" fill="#141414"/>
+            <rect x="9"   y="2" width="3"   height="10" rx="1" fill="#141414"/>
+            <rect x="13.5" y="0" width="2.5" height="12" rx="1" fill="#141414" opacity="0.35"/>
+          </svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <path d="M8 3C10.2 3 12.2 3.9 13.6 5.4L15 4C13.2 2.2 10.7 1 8 1C5.3 1 2.8 2.2 1 4L2.4 5.4C3.8 3.9 5.8 3 8 3Z" fill="#141414"/>
+            <path d="M8 6C9.4 6 10.6 6.6 11.5 7.5L12.9 6.1C11.6 4.8 9.9 4 8 4C6.1 4 4.4 4.8 3.1 6.1L4.5 7.5C5.4 6.6 6.6 6 8 6Z" fill="#141414"/>
+            <circle cx="8" cy="10.5" r="1.5" fill="#141414"/>
+          </svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true">
+            <rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="#141414" stroke-opacity="0.4"/>
+            <rect x="2" y="2" width="16" height="8" rx="2" fill="#141414"/>
+            <path d="M23 4.5V7.5C23.8 7.2 24.5 6.5 24.5 6C24.5 5.5 23.8 4.8 23 4.5Z" fill="#141414" opacity="0.4"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Scrollable content (no header — tela de celebração) -->
+      <div class="screen-scroll bonus-scroll">
+        <div class="bonus-content">
+
+          <!-- Success icon -->
+          <div class="bonus-icon-ring" aria-hidden="true">
+            <div class="bonus-icon-circle">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M7 18L14 25L29 10" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Heading + amount -->
+          <h1 class="bonus-heading">Seu bônus chegou!</h1>
+          <p class="bonus-amount">R$ 30,00</p>
+          <p class="bonus-desc">Carla Menezes fez a primeira aplicação e você ganhou R$ 30,00 disponíveis para investir agora.</p>
+
+          <!-- Summary -->
+          <div class="summary-card" role="list" aria-label="Detalhes do bônus">
+            <div class="summary-row" role="listitem">
+              <span class="sr-label">Origem</span>
+              <span class="sr-value">Indicação — MGM Turbo</span>
+            </div>
+            <div class="summary-row" role="listitem">
+              <span class="sr-label">Amigo indicado</span>
+              <span class="sr-value">Carla Menezes</span>
+            </div>
+            <div class="summary-row" role="listitem">
+              <span class="sr-label">Valor</span>
+              <span class="sr-value up">R$ 30,00</span>
+            </div>
+            <div class="summary-row" role="listitem">
+              <span class="sr-label">Status</span>
+              <span class="sr-value"><span class="badge badge--success">Disponível</span></span>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="bonus-ctas">
+            <button class="btn-primary full">Investir agora</button>
+            <button class="btn-secondary full">Ver todas as indicações</button>
+          </div>
+
+          <p class="bonus-hint">Você ainda tem 2 indicações pendentes. Lembre seus amigos de fazer a primeira aplicação.</p>
+
+        </div>
+      </div>
+
+      <!-- Bottom nav -->
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button class="nav-item active" aria-current="page">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          <span>Investir</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          <span>Carteira</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          <span>Cripto</span>
+        </button>
+        <button class="nav-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Perfil</span>
+        </button>
+      </nav>
+
+    </div>
+  </section>
+
+
+  <footer class="proto-footer">
+    <span>Protótipo · MGM Turbo · ArenaCash Q2 2026 · Apenas estrutura visual, sem JavaScript</span>
+    <span class="pa-logo-text">Product Arena</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
